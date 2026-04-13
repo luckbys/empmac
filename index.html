@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ForkliftOps MVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <template id="login-template">
+      <main class="login-page">
+        <section class="login-card">
+          <div class="brand-pill">ForkliftOps</div>
+          <h1>Controle total da operação</h1>
+          <p>Entre com um usuário de demonstração para visualizar o painel.</p>
+          <form id="login-form">
+            <label>E-mail
+              <input type="email" id="email" placeholder="admin@acme.com" required />
+            </label>
+            <button type="submit">Entrar no painel</button>
+          </form>
+        </section>
+      </main>
+    </template>
+
+    <template id="shell-template">
+      <div class="layout">
+        <aside class="sidebar">
+          <div class="sidebar-brand">
+            <div class="brand-dot"></div>
+            <div>
+              <strong>ForkliftOps</strong>
+              <small>Locação inteligente</small>
+            </div>
+          </div>
+          <nav id="menu"></nav>
+        </aside>
+
+        <section class="content-area">
+          <header class="topbar">
+            <div>
+              <input id="global-search" placeholder="Buscar por cliente, máquina, contrato..." />
+            </div>
+            <div class="topbar-actions">
+              <button class="icon-btn" aria-label="Notificações">🔔</button>
+              <span id="logged-user"></span>
+              <button id="logout-btn" class="ghost">Sair</button>
+            </div>
+          </header>
+          <main id="view"></main>
+        </section>
+      </div>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
